@@ -1,0 +1,27 @@
+{
+  "mean_lead_time_days": 5,
+  "sd_lead_time_days": 1.414,
+  "demand_term": 44.7,
+  "lead_time_term": 141.4,
+  "sd_over_lead_time": 148.3,
+  "service_levels": {
+    "0.9": {
+      "z": 1.282,
+      "safety_stock": 190,
+      "reorder_point": 690,
+      "room_left_in_freezer_at_trigger": 310
+    },
+    "0.95": {
+      "z": 1.645,
+      "safety_stock": 244,
+      "reorder_point": 744,
+      "room_left_in_freezer_at_trigger": 256
+    },
+    "0.99": {
+      "z": 2.326,
+      "safety_stock": 345,
+      "reorder_point": 845,
+      "room_left_in_freezer_at_trigger": 155
+    }
+  }
+}
