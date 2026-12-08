@@ -1,0 +1,27 @@
+{
+  "years": 1000,
+  "seed": 610,
+  "reorder_points": {
+    "500": {
+      "share_of_days_freezer_short": 0.176,
+      "share_of_demand_met": 0.759
+    },
+    "690": {
+      "share_of_days_freezer_short": 0.109,
+      "share_of_demand_met": 0.82
+    },
+    "744": {
+      "share_of_days_freezer_short": 0.111,
+      "share_of_demand_met": 0.818
+    },
+    "845": {
+      "share_of_days_freezer_short": 0.112,
+      "share_of_demand_met": 0.818
+    },
+    "900": {
+      "share_of_days_freezer_short": 0.111,
+      "share_of_demand_met": 0.818
+    }
+  },
+  "share_of_demand_met_by_a_full_oven": 0.92
+}
