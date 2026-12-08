@@ -10,6 +10,6 @@ Supporting material for Sebastián Vielmas's report "Assignment 4: Network Flows
 
 There is no `data/` folder: the inputs are the parameters of the class café (demand N(100, 20), lead time between 3 and 7 days, a freezer of 1000), which the script states, and no external data set is used.
 
-`m12_figures.py` and `m13_diagram.py` need matplotlib; they were run with Python 3.12 and matplotlib 3.11.2, and another matplotlib version changes the size of the image. `safety_stock.py` needs only the standard library. Each runs in seconds.
+`m12_figures.py` and `m13_diagram.py` need matplotlib; they were run with Python 3.12 and matplotlib 3.11.2, and matplotlib 3.9.4, 3.10.0 and 3.10.9 do not reproduce the figures byte for byte (two of the three also change size). `safety_stock.py` needs only the standard library. Each runs in seconds.
 
 The code and the report text are by Sebastián Vielmas; no licence is granted beyond what a reader needs to check the work.
